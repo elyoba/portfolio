@@ -1,0 +1,169 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Эльза Акимова: веб-разработчик и дизайнер. Сайты, лендинги, интернет-магазины и логотипы.">
+  <title>Эльза Акимова | веб-разработчик и дизайнер</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+<header class="header">
+  <div class="container header__in">
+    <a class="logo" href="#top">Elza<span>.</span>A</a>
+    <button class="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">Обо мне</a>
+      <a href="#projects">Проекты</a>
+      <a href="#prices">Услуги</a>
+      <a href="#skills">Навыки</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero__in">
+      <div class="hero__text">
+        <h1>Эльза <span class="c-pink">Акимова</span></h1>
+        <p class="hero__tag">создаю сайты и визуальные решения</p>
+        <p>Веб-разработчик и дизайнер. Делаю понятные сайты с чёткой структурой и аккуратной вёрсткой: от интернет-магазина до фотостока.</p>
+        <div class="btns">
+          <a class="btn btn--primary" href="#projects">Смотреть проекты</a>
+          <a class="btn btn--ghost" href="#contacts">Обсудить задачу</a>
+        </div>
+      </div>
+      <div class="hero__photo">
+        <div class="circle"></div>
+        <img src="assets/photo-cutout.png" alt="Эльза Акимова" width="600" height="654">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="container narrow">
+      <h2>Обо мне</h2>
+      <p>Меня зовут Эльза. Продумываю структуру сайта, рисую макет и верстаю готовые страницы: от идеи до результата, который открывается в браузере.</p>
+      <p>В портфолио собраны работы для разных задач: интернет-магазин, фотосток с авторами и коллекциями, сайт-визитка компании и логотип.</p>
+      <p>Мне нравится, когда дизайн выразительный, но при этом удобный: понятная навигация, читаемый текст и аккуратные детали.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="projects">
+    <div class="container">
+      <h2>Проекты</h2>
+
+      <article class="project">
+        <h3>The Loop</h3>
+        <p class="project__type">Интернет-магазин одежды и обуви</p>
+        <figure class="shot"><img src="assets/loop-preview.png" alt="Главная страница интернет-магазина The Loop" loading="lazy"></figure>
+        <div class="thumbs">
+          <figure class="shot"><img src="assets/pages/loop-2.png" alt="Коллекции и категории" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/loop-3.png" alt="Новые модели" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/loop-4.png" alt="Товары со скидками" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/loop-5.png" alt="Подвал сайта" loading="lazy"></figure>
+        </div>
+        <p>Шапка с корзиной, слайдер с акцией, блок про бесплатную доставку и карточки товаров. Сдержанная бежевая палитра и ровная сетка.</p>
+        <p class="project__tech">HTML, CSS</p>
+      </article>
+
+      <article class="project">
+        <h3>КАДРSTOCK</h3>
+        <p class="project__type">Фотосток</p>
+        <figure class="shot"><img src="assets/stock-preview.png" alt="Главная страница фотостока КАДРSTOCK" loading="lazy"></figure>
+        <div class="thumbs">
+          <figure class="shot"><img src="assets/pages/stock.png" alt="Страница каталога" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/stock-collection.png" alt="Страница коллекции" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/stock-authors.png" alt="Страница авторов" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/stock-photo.png" alt="Страница фотографии" loading="lazy"></figure>
+        </div>
+        <p>Каталог фотографий, коллекции, страницы авторов и тегов, карточки снимков, вход и личный кабинет. Всего около 70 связанных страниц.</p>
+        <p class="project__tech">HTML, CSS</p>
+      </article>
+
+      <article class="project">
+        <h3>Компания мечты</h3>
+        <p class="project__type">Сайт-визитка</p>
+        <figure class="shot"><img src="assets/visitka-preview.png" alt="Главная страница сайта-визитки «Компания мечты»" loading="lazy"></figure>
+        <div class="thumbs">
+          <figure class="shot"><img src="assets/pages/visitka-uslugi.png" alt="Страница услуг" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/visitka-about.png" alt="Страница о компании" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/visitka-clients.png" alt="Страница клиентов" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/pages/visitka-contacts.png" alt="Страница контактов" loading="lazy"></figure>
+        </div>
+        <p>Сайт компании подарков и бьюти-услуг. Пять страниц: главная, услуги, о нас, клиенты, контакты. Общий розовый стиль и навигация на всех страницах.</p>
+        <p class="project__tech">HTML, CSS</p>
+      </article>
+
+      <article class="project">
+        <h3>FastFood</h3>
+        <p class="project__type">Логотип</p>
+        <div class="logos">
+          <figure class="shot"><img src="assets/fastfood-logo.png" alt="Цветной логотип FastFood на белом фоне" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/logo-color.png" alt="Цветной логотип на фоне еды" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/logo-white.png" alt="Белый логотип на чёрном фоне" loading="lazy"></figure>
+          <figure class="shot"><img src="assets/logo-black.png" alt="Чёрный логотип на белом фоне" loading="lazy"></figure>
+        </div>
+        <p>Логотип для фастфуда: бургер в круге с надкусанным краем, вокруг стрелка. Есть цветной, чёрно-белый и инверсный варианты для разных фонов.</p>
+        <p class="project__tech">Графика</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="prices">
+    <div class="container narrow">
+      <h2>Услуги и цены</h2>
+      <p>Стоимость зависит от объёма страниц и задач. Точную цену назову после обсуждения.</p>
+      <table class="prices">
+        <thead>
+          <tr><th>Услуга</th><th>Цена</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Сайт-визитка, до 5 страниц</td><td>от 4 000 ₽</td></tr>
+          <tr><td>Лендинг, одна страница</td><td>от 5 000 ₽</td></tr>
+          <tr><td>Интернет-магазин или каталог</td><td>от 12 000 ₽</td></tr>
+          <tr><td>Вёрстка страницы по макету</td><td>от 1 000 ₽</td></tr>
+          <tr><td>Логотип</td><td>от 1 500 ₽</td></tr>
+        </tbody>
+      </table>
+      <p class="note">В работу входят структура, дизайн и вёрстка. Хостинг и домен оплачиваются отдельно.</p>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="skills">
+    <div class="container narrow">
+      <h2>Навыки</h2>
+      <ul class="plain">
+        <li><b>HTML и CSS.</b> Вёрстка по макету, Flexbox и Grid, адаптив под телефон и компьютер.</li>
+        <li><b>C#.</b> Основы программирования, работа с классами и коллекциями.</li>
+        <li><b>Графика.</b> Логотипы, подбор цветов и шрифтов, работа с изображениями.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="contacts">
+    <div class="container narrow">
+      <h2>Контакты</h2>
+      <p>Беру заказы на сайты, вёрстку и логотипы. Напишите в удобный вам мессенджер или на почту, обсудим задачу и сроки.</p>
+      <ul class="contacts">
+        <li><span>Почта</span><a href="mailto:akimova.elza@bk.ru">akimova.elza@bk.ru</a></li>
+        <li><span>Telegram</span><a href="https://t.me/ely0ba" target="_blank" rel="noopener">@ely0ba</a></li>
+        <li><span>ВКонтакте</span><a href="https://vk.com/elyoba" target="_blank" rel="noopener">vk.com/elyoba</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__in">
+    <span>Эльза Акимова, 2026</span>
+    <a href="#top">Наверх</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
